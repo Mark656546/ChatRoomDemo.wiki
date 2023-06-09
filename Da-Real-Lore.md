@@ -1,0 +1,1 @@
+The Lore Is That Its A Fake Chat Room And Its Meant To Send Demons To Johns House
